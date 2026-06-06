@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Military DEPO</title>
+    <link rel="stylesheet" href="Bootstrap-3.3.7-dist/css/bootstrap.min.css">
+    <style>
+        .carousel-inner > .item > img {
+            height: 250px;
+            object-fit: cover;
+            width: 100%;
+        }
+        .product-card {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+        .product-price {
+            font-size: 20px;
+            color: #b52b2b;
+            margin: 10px 0;
+        }
+        .sort-buttons {
+            margin: 20px 0;
+        }
+        .sort-buttons .btn {
+            margin-bottom: 10px;
+            margin-right: 5px;
+        }
+        @media (max-width: 767px) {
+            .carousel-inner > .item > img {
+                height: 180px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-default">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#military-menu">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="Скелет сайта.html">
+                    <span class="glyphicon glyphicon-tower"></span> Military DEPO
+                </a>
+            </div>
+            <div class="collapse navbar-collapse" id="military-menu">
+                <ul class="nav navbar-nav">
+                    <li class="active"><a href="#"><span class="glyphicon glyphicon-home"></span> Каталог</a></li>
+                    <li><a href="#"><span class="glyphicon glyphicon-flash"></span> Танки</a></li>
+                    <li><a href="#"><span class="glyphicon glyphicon-screenshot"></span> Зенит</a></li>
+                    <li><a href="#"><span class="glyphicon glyphicon-wrench"></span> Запчасти</a></li>
+                    <li><a href="#"><span class="glyphicon glyphicon-cog"></span> Станки</a></li>
+                    <li><a href="#"><span class="glyphicon glyphicon-road"></span> МАЗ</a></li>
+                    <li><a href="#"><span class="glyphicon glyphicon-off-road"></span> УАЗ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <div class="row">
+            <div class="col-xs-12">
+                <div id="myCarousel" class="carousel slide" data-ride="carousel">
+                    <ol class="carousel-indicators">
+                        <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+                        <li data-target="#myCarousel" data-slide-to="1"></li>
+                        <li data-target="#myCarousel" data-slide-to="2"></li>
+                    </ol>
+                    <div class="carousel-inner">
+                        <div class="item active">
+                            <img src="Photo_Military/photo_1_2026-05-29_12-53-18.jpg">
+                        </div>
+                        <div class="item">
+                            <img src="Photo_Military/photo_2_2026-05-29_12-53-18.jpg">
+                        </div>
+                        <div class="item">
+                            <img src="Photo_Military/photo_4_2026-05-29_12-53-18.jpg">
+                        </div>
+                    </div>
+                    <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+                        <span class="glyphicon glyphicon-chevron-left"></span>
+                    </a>
+                    <a class="right carousel-control" href="#myCarousel" data-slide="next">
+                        <span class="glyphicon glyphicon-chevron-right"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="row sort-buttons">
+            <div class="col-xs-12">
+                <button class="btn btn-primary"><span class="glyphicon glyphicon-sort"></span> Сортировка</button>
+                <button class="btn btn-default"><span class="glyphicon glyphicon-calendar"></span> Год</button>
+                <button class="btn btn-info"><span class="glyphicon glyphicon-star"></span> Качество</button>
+                <button class="btn btn-warning"><span class="glyphicon glyphicon-stats"></span> Состояние</button>
+                <button class="btn btn-danger"><span class="glyphicon glyphicon-globe"></span> Страна</button>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <a href="чистыйHTML.html" style="text-decoration:none; color:inherit;">
+                    <div class="product-card">
+                        <img src="Photo_Military/photo_1_2026-05-29_12-53-18.jpg" style="width:100%; height:120px; object-fit:cover; border-radius:4px; margin-bottom:10px;">
+                        <div><strong><span class="glyphicon glyphicon-tag"></span> Название</strong> <sup>69</sup></div>
+                        <div class="product-price"><span class="glyphicon glyphicon-usd"></span> 1999</div>
+                        <button class="btn btn-success"><span class="glyphicon glyphicon-shopping-cart"></span> Купить</button>
+                    </div>
+                </a>
+            </div>
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <a href="чистыйHTML.html" style="text-decoration:none; color:inherit;">
+                    <div class="product-card">
+                        <img src="Photo_Military/photo_2_2026-05-29_12-53-18.jpg" style="width:100%; height:120px; object-fit:cover; border-radius:4px; margin-bottom:10px;">
+                        <div><strong><span class="glyphicon glyphicon-tag"></span> Название</strong> <sup>69</sup></div>
+                        <div class="product-price"><span class="glyphicon glyphicon-usd"></span> 1999</div>
+                        <button class="btn btn-success"><span class="glyphicon glyphicon-shopping-cart"></span> Купить</button>
+                    </div>
+                </a>
+            </div>
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <a href="чистыйHTML.html" style="text-decoration:none; color:inherit;">
+                    <div class="product-card">
+                        <img src="Photo_Military/photo_3_2026-05-29_12-53-18.jpg" style="width:100%; height:120px; object-fit:cover; border-radius:4px; margin-bottom:10px;">
+                        <div><strong><span class="glyphicon glyphicon-tag"></span> Название</strong> <sup>69</sup></div>
+                        <div class="product-price"><span class="glyphicon glyphicon-usd"></span> 1999</div>
+                        <button class="btn btn-success"><span class="glyphicon glyphicon-shopping-cart"></span> Купить</button>
+                    </div>
+                </a>
+            </div>
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <a href="чистыйHTML.html" style="text-decoration:none; color:inherit;">
+                    <div class="product-card">
+                        <img src="Photo_Military/photo_4_2026-05-29_12-53-18.jpg" style="width:100%; height:120px; object-fit:cover; border-radius:4px; margin-bottom:10px;">
+                        <div><strong><span class="glyphicon glyphicon-tag"></span> Название</strong> <sup>69</sup></div>
+                        <div class="product-price"><span class="glyphicon glyphicon-usd"></span> 1999</div>
+                        <button class="btn btn-success"><span class="glyphicon glyphicon-shopping-cart"></span> Купить</button>
+                    </div>
+                </a>
+            </div>
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <a href="чистыйHTML.html" style="text-decoration:none; color:inherit;">
+                    <div class="product-card">
+                        <img src="Photo_Military/photo_5_2026-05-29_12-53-18.jpg" style="width:100%; height:120px; object-fit:cover; border-radius:4px; margin-bottom:10px;">
+                        <div><strong><span class="glyphicon glyphicon-tag"></span> Название</strong> <sup>69</sup></div>
+                        <div class="product-price"><span class="glyphicon glyphicon-usd"></span> 1999</div>
+                        <button class="btn btn-success"><span class="glyphicon glyphicon-shopping-cart"></span> Купить</button>
+                    </div>
+                </a>
+            </div>
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <a href="чистыйHTML.html" style="text-decoration:none; color:inherit;">
+                    <div class="product-card">
+                        <img src="Photo_Military/photo_6_2026-05-29_12-53-18.jpg" style="width:100%; height:120px; object-fit:cover; border-radius:4px; margin-bottom:10px;">
+                        <div><strong><span class="glyphicon glyphicon-tag"></span> Название</strong> <sup>69</sup></div>
+                        <div class="product-price"><span class="glyphicon glyphicon-usd"></span> 1999</div>
+                        <button class="btn btn-success"><span class="glyphicon glyphicon-shopping-cart"></span> Купить</button>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="container">
+        <div class="row">
+            <div class="col-xs-12">
+                <hr>
+                <p><span class="glyphicon glyphicon-info-sign"></span> Юридическая информация о сайте</p>
+                <small><span class="glyphicon glyphicon-copyright-mark"></span> Military DEPO — Все права защищены. Данные носят ознакомительный характер.</small>
+                <div style="margin-top:15px;">
+                    <strong>НАШИ КОНТАКТЫ</strong>
+                    <p>+375-25-608-04-49<br>+375-33-670-39-33<br>+375-33-359-35-00 (факс)<br>
+                    markuncev@gmail.com<br>andrey.glent@mail.ru<br>05032008danila.anui@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="Bootstrap-3.3.7-dist/js/bootstrap.min.js"></script>
+    <script>
+        $('.carousel').carousel({ interval: 4000 });
+    </script>
+</body>
+</html>
